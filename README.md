@@ -39,14 +39,14 @@ cd Monitoreo_ContaminacionAire
 Para trabajar en paralelo sin pisarse archivos:
 
 ```bash
-# Marco trabaja en:
-git checkout -b feat/marco-bd-backend
+# Base de datos, autenticación y API operativa:
+git checkout -b feat/api-database-auth
 
-# Daniel trabaja en:
-git checkout -b feat/daniel-motor-matematico
+# Motor matemático, DEM e interpolación espacial:
+git checkout -b feat/math-engine-3d
 
-# Emiliano trabaja en:
-git checkout -b feat/emiliano-frontend-2d-3d
+# Interfaz web, mapas 2D y visor 3D:
+git checkout -b feat/frontend-ui-maps
 ```
 
 ---
